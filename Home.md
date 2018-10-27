@@ -25,5 +25,5 @@ Welcome to the Whistle wiki!
 
 ***
 `/post - POST`
-`{ token, text, group }`
+`{ text, group }`
 `{post_id}`, 200 
