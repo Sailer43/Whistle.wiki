@@ -1,5 +1,7 @@
 Welcome to the Whistle wiki!
 
+`URL: https://whistle-hackohio.herokuapp.com/`
+
 ### API
 `/login` - POST
 `{ "username": "", "password": ""}`
