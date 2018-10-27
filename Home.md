@@ -5,7 +5,7 @@ Welcome to the Whistle wiki!
 ### API
 `/login` - POST
 `{ "username": "", "password": ""}`
-`{ "token": "string token" }` - 201
+`{}` - 201
 
 ***
 `/ = /posts/0`
@@ -20,7 +20,7 @@ Welcome to the Whistle wiki!
 ***
 `/user/<id>` - GET
 `/user == yourself`
-`{ token: String }`
+`{}`
 `{ avatar: String, username: String, posts: [{ text: String, author_id: String, author_name: String, rating: Int, id: Int}], windows: [{group: Int, start_time: seconds, duration: seconds}]}`
 
 ***
