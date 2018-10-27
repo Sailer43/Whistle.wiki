@@ -15,15 +15,19 @@ Welcome to the Whistle wiki!
 
 ***
 `/post/<id>` - GET
-`{ text: String, author_id: String, author_name: String, rating: Int, id: Int, comments: [{text: String, author_name, author_id: String, id: Int, rating: Int}]}"
+`{ text: String, author_id: String, author_name: String, rating: Int, id: String, comments: [{text: String, author_name, author_id: String, id: String, rating: Int}]}"
 
 ***
 `/user/<id>` - GET
 `/user == yourself`
 `{}`
-`{ avatar: String, username: String, posts: [{ text: String, author_id: String, author_name: String, rating: Int, id: Int}], windows: [{group: Int, start_time: seconds, duration: seconds}]}`
+`{ avatar: String, username: String, posts: [{ text: String, author_id: String, author_name: String, rating: Int, id: String}], groups: [{id, name}], windows: [{group: String, start_time: seconds, duration: seconds, id: String}]}`
+
+***
+`/group/<id>`
+`{ id, name}`
 
 ***
 `/post - POST`
-`{ text, group }`
+`{ text, window_id }`
 `{post_id}`, 200 
