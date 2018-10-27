@@ -24,6 +24,6 @@ Welcome to the Whistle wiki!
 `{ avatar: String, username: String, posts: [{ text: String, author_id: String, author_name: String, rating: Int, id: Int}], windows: [{group: Int, start_time: seconds, duration: seconds}]}`
 
 ***
-`/posts - POST`
-`{ token, text }`
+`/post - POST`
+`{ token, text, group }`
 `{post_id}`, 200 
