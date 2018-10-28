@@ -10,7 +10,7 @@ Welcome to the Whistle wiki!
 ***
 `/ = /posts/0`
 `/posts/<group_id>` - GET
-`{ "posts": [ { text: String, author_id: String, author_name: String, rating: Int, window_id: Int, published: Bool}] 
+`{ "posts": [ { text: String, author_id: String, author_name: String, rating: Int, window_id: Int, published: Bool, post_id: String}]}` 
 
 
 ***
