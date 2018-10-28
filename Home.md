@@ -10,12 +10,12 @@ Welcome to the Whistle wiki!
 ***
 `/ = /posts/0`
 `/posts/<group_id>` - GET
-`{ "posts": [ { text: String, author_id: String, author_name: String, rating: Int, id: Int}] 
+`{ "posts": [ { text: String, author_id: String, author_name: String, rating: Int, window_id: Int, published: Bool}] 
 
 
 ***
 `/post/<id>` - GET
-`{ text: String, author_id: String, author_name: String, rating: Int, id: String, comments: [{text: String, author_name, author_id: String, id: String, rating: Int}]}"
+`{ text: String, author_id: String, author_name: String, rating: Int, post_id: String, comments: [{text: String, author_name, author_id: String, window_id: String, rating: Int, published: Bool}]}"
 
 ***
 `/user/<id>` - GET
