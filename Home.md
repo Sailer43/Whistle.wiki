@@ -15,7 +15,7 @@ Welcome to the Whistle wiki!
 
 ***
 `/post/<id>` - GET
-`{ text: String, author_id: String, author_name: String, rating: Int, post_id: String, published: Bool, window_id: String, comments: [{text: String, author_name, author_id: String, rating: Int}]}"
+`{ text: String, author_id: String, author_name: String, rating: Int, post_id: String, published: Bool, window_id: String, comments: [{text: String, author_name, author_id: String, rating: Int}]}`
 
 ***
 `/user/<id>` - GET
